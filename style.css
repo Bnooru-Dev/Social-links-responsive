@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+   
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --color-grey-800: hsl(0, 0%, 12%);
+    --color-grey-900: hsl(0, 0%, 8%);
+    --font-size:0.875rem;
+    --font: Inter,sans-serif;
+}
+
+
+.container{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height:100vh;
+    font-family: var(--font);
+    background-color: var(--color-grey-900);
+    
+    
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-width:20rem;
+    padding: 1.5rem;
+     background-color: var(--color-grey-800);
+    box-sizing: border-box;
+    border-radius: 1em;
+    gap: 1.5rem;
+}
+
+.card-pic img{
+    max-width: 6rem;
+    border-radius: 6rem;
+}
+.card-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-white);
+    gap:0.5rem;
+    font-size: var(--font-size);
+    text-align: center;
+
+    
+}
+.card-info h1{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.local{
+    font-weight: 600;
+    color: var(--color-green);
+}
+.description{
+    font-weight: 300;
+    color: rgb(226, 226, 226);
+    margin-top: 1rem;
+}
+
+.card-links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.card-links a{
+
+    min-width: 17rem;
+    padding: 0.8rem 0;
+    text-decoration: none;
+    color: var(--color-white);
+    font-size: var(--font-size);
+    font-weight: 600;
+    
+    border-radius: 0.5rem;
+    text-align: center;
+    background-color: var(--color-grey-700);
+}
+.card-links a:hover{
+    background-color: var(--color-green);
+    color: var(--color-grey-900);
+}
+
+@media(min-width:48rem){
+    .card{
+        min-width: 25rem;
+    }
+    .card-links a{
+        min-width: 23rem;
+    }
+
+}
+    
+        
+
